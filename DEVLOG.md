@@ -1,0 +1,25 @@
+# 18/11/26
+- [x] Find youtube API to search videos and get their stats
+- [ ] Basic game logic with fixed data
+    - done with mock data
+    - just foward action, no comparision logic included
+    - problem with the last item
+- [x] Connect Neon Database
+    - enough to say hello world
+
+# 19/11/26
+- [x] game logic with mock data
+- [x] format number on view, like, comment in format (xxx,xxx,xxx)
+- [x] end game modal
+
+# 21/11/26
+- [x] logic for last item
+
+# 24/11/26
+- [x] switch mode logic
+
+# 26/11/26
+- [x] add end game logic for each mode
+    - switch mode reset all score state
+    - add video map state: mode -> video object
+    - video object: boolen flag to mark it finish, and video list
