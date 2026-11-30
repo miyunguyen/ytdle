@@ -1,6 +1,6 @@
 # 18/11/26
 - [x] Find youtube API to search videos and get their stats
-- [ ] Basic game logic with fixed data
+- [x] Basic game logic with fixed data
     - done with mock data
     - just foward action, no comparision logic included
     - problem with the last item
@@ -23,3 +23,8 @@
     - switch mode reset all score state
     - add video map state: mode -> video object
     - video object: boolen flag to mark it finish, and video list
+
+# 30/11/26
+- [x] create data schema on Neon
+- [ ] api for fetching today videos from Neon
+- [ ] remove mock video
