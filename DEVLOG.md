@@ -26,5 +26,7 @@
 
 # 30/11/26
 - [x] create data schema on Neon
-- [x] api for fetching a game and its videos from Neon
-- [ ] replace mock videos with videos from Neon
+- [x] api for fetching a game and its videos from Neon (/api/games/date=?)
+
+# 7/12/26
+- [x] replace mock videos with videos from Neon

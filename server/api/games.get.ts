@@ -2,7 +2,7 @@ export default defineEventHandler(async (event) => {
   try {
     const query = getQuery(event)
 
-    const date = query.date || new Date()
+    const date = query.date || new Date("2026-11-30")
     const [game] = await sql`select id, theme, date from games where date=${date}`
   
     const viewVideos = await sql
