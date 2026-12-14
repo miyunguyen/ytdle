@@ -30,3 +30,7 @@
 
 # 7/12/26
 - [x] replace mock videos with videos from Neon
+
+# 14/12/26
+- [x] add local storage for games
+- [x] replace video map variable with object 
